@@ -6,4 +6,4 @@ Baruthane Ortaokulu (İlkadım / Samsun) tarafından TÜBİTAK 4004 Doğa Eğiti
 
 Site: https://satidurmuskaya-pixel.github.io/kesfet-kodla-gelistir/
 
-Instagram: [@kesfetkodlagelistir](https://www.instagram.com/kesfetkodlagelistir/)
+Instagram: [@vibecodingilekesfet](https://www.instagram.com/vibecodingilekesfet/)
