@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Keşfet, Kodla, Geliştir | Vibe Coding ile Disiplinler Arası Öğrenme</title>
+<meta name="description" content="6. ve 7. sınıf öğrencilerinin bilimsel olguları deney, oyun ve tasarımla keşfettiği, ardından Vibe Coding ile kendi dijital uygulamalarını geliştirdiği beş günlük bilim okulu. Baruthane Ortaokulu, Samsun.">
+<meta property="og:title" content="Keşfet, Kodla, Geliştir">
+<meta property="og:description" content="Vibe Coding ile Disiplinler Arası Öğrenme. 4-8 Ekim 2027, Samsun.">
+<meta property="og:image" content="https://satidurmuskaya-pixel.github.io/kesfet-kodla-gelistir/logo-kare.png">
+<meta property="og:url" content="https://satidurmuskaya-pixel.github.io/kesfet-kodla-gelistir/">
+<link rel="icon" href="isaret.svg" type="image/svg+xml">
+<style>
+:root{
+  --teal:#0E9F8E; --teal-soft:#E6F6F4;
+  --orange:#F28C28; --orange-soft:#FEF1E4;
+  --navy:#1F4E9C; --navy-soft:#E9EFF9;
+  --yellow:#F5B700;
+  --ink:#1A202C; --muted:#4A5568; --line:#E2E8F0; --bg:#FAFBFC;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:"Segoe UI",Roboto,"Fira Sans","Helvetica Neue",Arial,sans-serif;color:var(--ink);background:#fff;line-height:1.6;font-size:17px}
+a{color:var(--navy)}
+.wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+header.top{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.95);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:68px}
+.top img{height:54px;width:auto;display:block}
+.top nav{display:flex;gap:18px;flex-wrap:wrap}
+.top nav a{text-decoration:none;color:var(--muted);font-weight:600;font-size:15px}
+.top nav a:hover{color:var(--teal)}
+.hero{background:linear-gradient(160deg,var(--teal-soft) 0%,#fff 55%,var(--orange-soft) 100%);padding:64px 0 56px}
+.hero h1{font-size:clamp(30px,5vw,46px);line-height:1.15;margin:0 0 16px;letter-spacing:-.5px}
+.hero h1 .k1{color:var(--teal)} .hero h1 .k2{color:var(--orange)} .hero h1 .k3{color:var(--navy)}
+.hero p.lead{font-size:clamp(17px,2.2vw,20px);color:var(--muted);max-width:720px;margin:0 0 28px}
+.facts{display:flex;flex-wrap:wrap;gap:10px;padding:0;margin:0;list-style:none}
+.facts li{background:#fff;border:1px solid var(--line);border-radius:999px;padding:8px 16px;font-weight:600;font-size:15px}
+.facts li b{color:var(--teal)}
+section{padding:56px 0}
+section.alt{background:var(--bg);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+h2{font-size:clamp(24px,3.4vw,32px);margin:0 0 14px;letter-spacing:-.3px}
+h2 small{display:block;font-size:14px;letter-spacing:1.5px;text-transform:uppercase;color:var(--orange);margin-bottom:6px}
+.intro{max-width:780px;color:var(--muted)}
+.loop{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:28px}
+.step{background:#fff;border:1px solid var(--line);border-radius:16px;padding:22px;position:relative}
+.step .num{display:inline-flex;align-items:center;justify-content:center;width:38px;height:38px;border-radius:50%;color:#fff;font-weight:700;margin-bottom:10px}
+.step h3{margin:0 0 6px;font-size:20px}
+.step p{margin:0;color:var(--muted);font-size:16px}
+.s1 .num{background:var(--teal)} .s2 .num{background:var(--orange)} .s3 .num{background:var(--navy)}
+.callout{margin-top:26px;background:var(--navy-soft);border-left:5px solid var(--navy);border-radius:10px;padding:18px 20px;color:var(--ink)}
+.callout b{color:var(--navy)}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px;margin-top:26px}
+.card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px 22px}
+.card .tag{display:inline-block;font-size:13px;font-weight:700;letter-spacing:.5px;text-transform:uppercase;padding:3px 10px;border-radius:6px;margin-bottom:10px}
+.card h3{margin:0 0 4px;font-size:18px}
+.card .pair{display:flex;flex-direction:column;align-items:flex-start;gap:4px;font-weight:600;margin:6px 0 10px}
+.card .pair span{padding:4px 10px;border-radius:8px;font-size:15px}
+.card .pair .ph{background:#F1F5F9}
+.card .pair .dg{background:var(--orange-soft);color:#9A4D0B}
+.card .pair i{font-style:normal;color:var(--muted)}
+.card p{margin:0;color:var(--muted);font-size:15.5px}
+.t-be{background:#E8F5E9;color:#2E7D32} .t-mat{background:var(--navy-soft);color:var(--navy)}
+.t-fen{background:var(--teal-soft);color:#0B7468} .t-sos{background:#FFF4D6;color:#8A6400}
+.t-tt{background:#FCE8EC;color:#A3324B} .t-yz{background:#EEE9FB;color:#5B3EB0}
+.days{list-style:none;padding:0;margin:26px 0 0;display:grid;gap:12px}
+.days li{display:grid;grid-template-columns:110px 1fr;gap:16px;align-items:start;background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 18px}
+.days .d{font-weight:800;color:var(--teal)}
+.days .d span{display:block;font-weight:600;color:var(--muted);font-size:14px}
+.days p{margin:0;color:var(--muted)}
+.days strong{color:var(--ink)}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:22px}
+.box{background:#fff;border:1px solid var(--line);border-radius:16px;padding:22px}
+.box h3{margin:0 0 8px;font-size:19px}
+.box ul{margin:0;padding-left:20px;color:var(--muted)}
+.box li{margin-bottom:6px}
+.insta{display:inline-flex;align-items:center;gap:10px;background:var(--ink);color:#fff;text-decoration:none;font-weight:700;padding:12px 20px;border-radius:12px;margin-top:6px}
+.insta:hover{background:var(--navy)}
+footer{background:var(--ink);color:#CBD5E0;padding:30px 0;font-size:15px}
+footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:center}
+footer a{color:#fff}
+@media (max-width:820px){
+  .loop,.grid2{grid-template-columns:1fr}
+  .top nav{display:none}
+  .days li{grid-template-columns:1fr;gap:4px}
+}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a href="#" aria-label="Ana sayfa"><img src="logo.svg" alt="Keşfet, Kodla, Geliştir"></a>
+    <nav aria-label="Sayfa içi">
+      <a href="#proje">Proje</a>
+      <a href="#atolyeler">Atölyeler</a>
+      <a href="#program">Program</a>
+      <a href="#sergi">Sergi</a>
+      <a href="#iletisim">İletişim</a>
+    </nav>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="wrap">
+    <h1><span class="k1">Keşfet</span>, <span class="k2">Kodla</span>, <span class="k3">Geliştir</span></h1>
+    <p class="lead">6. ve 7. sınıf öğrencileri bilimsel olguları önce deney, oyun ve tasarımla keşfediyor; sonra öğrendiklerini Vibe Coding ile kendi dijital uygulamalarına dönüştürüp test ediyor.</p>
+    <ul class="facts">
+      <li><b>4-8 Ekim 2027</b></li>
+      <li>Samsun, İlkadım</li>
+      <li>30 öğrenci, 15 takım</li>
+      <li>5 disiplin</li>
+      <li>Kapanış sergisi: Bilim Samsun</li>
+    </ul>
+  </div>
+</div>
+
+<section id="proje">
+  <div class="wrap">
+    <h2><small>Proje hakkında</small>Yapay zekayı sorgulayan ve onunla üreten öğrenciler</h2>
+    <p class="intro">Yapay zeka araçları ortaokul öğrencilerinin günlük hayatına hızla girdi. Ancak öğrenciler bu araçların ürettiği bilgiyi çoğu zaman kontrol etmeden kabul ediyor ve onlarla bir şey üretme deneyimine sahip olmuyor. Proje, öğrencilerin yapay zekayı yalnızca soru soran kullanıcılar olarak değil, sonucu sınayan, hatayı bulan ve ürününü geliştiren kişiler olarak kullanmasını hedefliyor.</p>
+
+    <div class="loop">
+      <div class="step s1">
+        <div class="num">1</div>
+        <h3>Keşfet</h3>
+        <p>Öğrenciler kavramı önce somut olarak yaşar: seksek oynar, bahçeyi ölçer, termos tasarlar, kaynak inceler, atık malzemeyle eser üretir.</p>
+      </div>
+      <div class="step s2">
+        <div class="num">2</div>
+        <h3>Kodla</h3>
+        <p>Topladıkları veri ve bilgilerle, ne istediklerini doğal dille yazarak dijital bir oyun, hesaplayıcı ya da uygulama oluştururlar.</p>
+      </div>
+      <div class="step s3">
+        <div class="num">3</div>
+        <h3>Geliştir</h3>
+        <p>Uygulamanın sonucunu kendi ölçümleri ve güvenilir kaynaklarla karşılaştırır, hataları yeni istemlerle düzeltir, ürünü yeniden test ederler.</p>
+      </div>
+    </div>
+
+    <div class="callout"><b>Vibe Coding nedir?</b> Programlama dili bilmeden, yapmak istediğini doğal dille anlatarak uygulama oluşturma ve sonucu deneyerek ürünü adım adım geliştirme yaklaşımıdır. Öğrenciler çalışmalarını EBA hesaplarıyla eriştikleri Canva Code ortamında yapacaktır; ayrı bir hesap açmaları gerekmez.</div>
+  </div>
+</section>
+
+<section class="alt" id="atolyeler">
+  <div class="wrap">
+    <h2><small>Atölyeler</small>Her disiplinde önce deneyim, sonra dijital ürün</h2>
+    <p class="intro">Her fiziksel atölyenin ardından aynı konuda bir Vibe Coding atölyesi gelir. Öğrenciler fiziksel atölyede ürettikleri veriyi dijital araçlarında kullanır.</p>
+    <div class="cards">
+      <div class="card">
+        <span class="tag t-yz">Yapay zeka okuryazarlığı</span>
+        <h3>Yapay Zeka Her Zaman Haklı mı?</h3>
+        <p>Öğrenciler yapay zeka yanıtlarındaki iddiaları güvenilir kaynaklarla karşılaştırır, kişisel verilerin korunmasına ilişkin durumlar üzerinde karar verir. Ardından ilk Vibe Coding deneyimlerini yaşarlar.</p>
+      </div>
+      <div class="card">
+        <span class="tag t-be">Beden eğitimi</span>
+        <div class="pair"><span class="ph">Sekseği Oyna, Kuralı Keşfet</span><i>↓</i><span class="dg">Sekseği Kodla</span></div>
+        <p>Oyunu oynayarak kuralları ve işlem sırasını keşfeden öğrenciler, bu kuralları dijital bir oyuna dönüştürür.</p>
+      </div>
+      <div class="card">
+        <span class="tag t-mat">Matematik</span>
+        <div class="pair"><span class="ph">Ölç, Küçült, Tasarla</span><i>↓</i><span class="dg">Ölçeği Kodla</span></div>
+        <p>Gerçek bir alanı ölçüp 1:100 ölçekli yerleşim planı çizen öğrenciler, hesaplarını kendi geliştirdikleri dijital hesaplayıcıyla doğrular.</p>
+      </div>
+      <div class="card">
+        <span class="tag t-fen">Fen bilimleri</span>
+        <div class="pair"><span class="ph">Isıyı Koru: Kendi Termosunu Tasarla</span><i>↓</i><span class="dg">Dijital Termos Laboratuvarı</span></div>
+        <p>Farklı yalıtım malzemeleriyle termos tasarlayıp sıcaklığı ölçen öğrenciler, ölçümlerini karşılaştıran bir uygulama geliştirir.</p>
+      </div>
+      <div class="card">
+        <span class="tag t-sos">Sosyal bilgiler</span>
+        <div class="pair"><span class="ph">Kültürel Miras Dedektifleri</span><i>↓</i><span class="dg">Samsun Kültür Atlası</span></div>
+        <p>Samsun'un kültürel mirasına ilişkin iddiaları farklı kaynaklarla doğrulayan öğrenciler, bilgileri dijital bir atlasta bir araya getirir.</p>
+      </div>
+      <div class="card">
+        <span class="tag t-tt">Teknoloji ve tasarım</span>
+        <div class="pair"><span class="ph">Atıktan Sanata: Kolaj ve Rölyef</span><i>↓</i><span class="dg">Eserim Dijital Müzede</span></div>
+        <p>Geri dönüştürülebilir malzemelerle eser üreten öğrenciler, eserlerini dijital müze kartlarına dönüştürür.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="program">
+  <div class="wrap">
+    <h2><small>Program</small>Beş gün</h2>
+    <ul class="days">
+      <li><div class="d">1. Gün<span>4 Ekim</span></div><p><strong>Tanışma, yapay zeka okuryazarlığı ve ilk uygulama.</strong> Takımlar kurulur, yapay zeka yanıtları sorgulanır, öğrenciler ilk Vibe Coding deneyimini yaşar. Öğleden sonra seksek oynanır ve dijital oyuna dönüştürülür.</p></li>
+      <li><div class="d">2. Gün<span>5 Ekim</span></div><p><strong>Matematik:</strong> Ölç, Küçült, Tasarla ve Ölçeği Kodla.</p></li>
+      <li><div class="d">3. Gün<span>6 Ekim</span></div><p><strong>Fen bilimleri:</strong> Isıyı Koru ve Dijital Termos Laboratuvarı.</p></li>
+      <li><div class="d">4. Gün<span>7 Ekim</span></div><p><strong>Sosyal bilgiler ile teknoloji ve tasarım:</strong> Kültürel Miras Dedektifleri, Samsun Kültür Atlası, Atıktan Sanata ve Eserim Dijital Müzede.</p></li>
+      <li><div class="d">5. Gün<span>8 Ekim</span></div><p><strong>Bilim Samsun:</strong> Ürünler son kez test edilir ve geliştirilir, ardından kapanış sergisi yapılır.</p></li>
+    </ul>
+    <p class="intro" style="margin-top:18px">İlk dört günün etkinlikleri Baruthane Ortaokulunda, son gün Bilim Samsun'da yapılacaktır. Program konaklamasızdır.</p>
+  </div>
+</section>
+
+<section class="alt" id="sergi">
+  <div class="wrap">
+    <h2><small>Kapanış</small>Keşfet, Kodla, Paylaş! Dijital Ürün Sergisi</h2>
+    <p class="intro">Son gün öğrenciler geliştirdikleri dijital seksek oyununu, ölçek hesaplayıcıyı, ısı yalıtımı karşılaştırma aracını ve Samsun Kültür Atlası'nı Bilim Samsun'da velilere, öğretmenlere ve ziyaretçilere tanıtacak; ürünlerin hangi bilimsel bilgiye dayandığını anlatacaktır.</p>
+    <div class="grid2">
+      <div class="box">
+        <h3>Proje çıktıları</h3>
+        <ul>
+          <li>Öğrencilerin geliştirdiği dijital oyun, hesaplayıcı ve uygulamalar</li>
+          <li>Öğretmenlerin kendi derslerinde kullanabileceği dijital etkinlik kılavuzu</li>
+          <li>Etkinlik yönergeleri ve örnek istemler</li>
+        </ul>
+        <p style="margin:10px 0 0;color:var(--muted);font-size:15px">Kılavuz ve öğrenci ürünleri yayımlandığında bu sayfada paylaşılacaktır.</p>
+      </div>
+      <div class="box">
+        <h3>Kimler katılabilir?</h3>
+        <ul>
+          <li>İlkadım ilçesindeki resmi ortaokullarda okuyan 6. ve 7. sınıf öğrencileri</li>
+          <li>Farklı okullardan, her okuldan en fazla 5 öğrenci</li>
+          <li>Teknolojiye erişimi sınırlı öğrencilere öncelik verilir; programlama bilgisi gerekmez</li>
+        </ul>
+        <p style="margin:10px 0 0;color:var(--muted);font-size:15px">Başvuru duyuruları okullar aracılığıyla ve Instagram hesabımızdan yapılacaktır.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="iletisim">
+  <div class="wrap">
+    <h2><small>Ekip ve iletişim</small>Proje ekibi</h2>
+    <div class="grid2">
+      <div class="box">
+        <h3>Yürütücü kurum</h3>
+        <ul>
+          <li>Baruthane Ortaokulu, İlkadım / Samsun</li>
+          <li>Proje yürütücüsü: Satı Karaca Durmuşkaya, Bilişim Teknolojileri ve Yazılım Öğretmeni</li>
+        </ul>
+      </div>
+      <div class="box">
+        <h3>Ekip</h3>
+        <ul>
+          <li>Beş disiplinden deneyimli branş öğretmenleri</li>
+          <li>Ondokuz Mayıs Üniversitesi ve Süleyman Demirel Üniversitesinden akademisyenler</li>
+          <li>Öğretmen adayları, psikolojik danışmanlar ve sağlık personeli</li>
+        </ul>
+      </div>
+    </div>
+    <p style="margin-top:24px">Projeden haberler ve duyurular için:</p>
+    <a class="insta" href="https://www.instagram.com/kesfetkodlagelistir/" target="_blank" rel="noopener">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>
+      @kesfetkodlagelistir
+    </a>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span>Keşfet, Kodla, Geliştir: Vibe Coding ile Disiplinler Arası Öğrenme</span>
+    <span>TÜBİTAK 4004 Doğa Eğitimi ve Bilim Okulları Destekleme Programı kapsamında hazırlanmış bir proje önerisidir.</span>
+  </div>
+</footer>
+
+</body>
+</html>
